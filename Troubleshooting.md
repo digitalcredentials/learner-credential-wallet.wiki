@@ -1,6 +1,6 @@
 # Setup of the LCW App
 * Run `asdf install` to install the proper versions of the technologies used listed in the `.tool-versions` file
-  * If you need to add anything, run `asdf plugin add [plugin-name]`
+  * If you need to install anything, run `asdf plugin add [plugin-name]` to add it to your local machine
   * Here is a link if you need it to the [asdf installation documentation](https://asdf-vm.com/guide/getting-started.html#getting-started) _(homebrew is the easiest)_
 * Run `npm i --legacy-peer-deps`
   * Note: The app will crash if you try to use just `npm i` or `yarn` for example
