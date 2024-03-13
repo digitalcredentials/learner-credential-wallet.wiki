@@ -1,22 +1,3 @@
-# Background info:
-This project was started with Expo, but had to be ejected because some libraries 
-did not support it. Do not develop using Expo, even if it might still launch. 
-That being said, we are still using [unimodules](https://github.com/unimodules/react-native-unimodules), 
-so feel free to install and use packages from the Expo community.
-
-If you get cryptic errors like the following:
-
-```
-** BUILD FAILED **
-
-The following build commands failed:
-	CompileC /Users/jc/Library/Developer/Xcode/DerivedData/eduwallet-cikpfctcsrnvkqflqlievgbjvnfr/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RealmJS.build/Objects-normal/x86_64/RealmReact.o /Users/jc/gitlab\ github/digitalcredentials/learner-credential-wallet/node_modules/realm/react-native/ios/RealmReact/RealmReact.mm normal x86_64 objective-c++ com.apple.compilers.llvm.clang.1_0.compiler (in target 'RealmJS' from project 'Pods')
-(1 failure)
-```
-
-Then check your version of cocoa pods.  If it is 1.9.3, try upgrading it to 
-something newer, like 1.11.2_1
-
 # Errors Encountered
 ## Try Clearing Your Cache
 * `npm cache clean --force`
@@ -55,3 +36,22 @@ Determine which `cocoapods` lib you have installed, and by what method. Run:
 
 #### Current Known Bug as of Dec 2023 for iOS
 An error about the `RTC_Folly` Pod. To fix this, you'll need to fix the syntax of a function call (as of writing) on `line 131` from `std::unary_function` to `std::__unary_function` in a file named `hash`. You'll be able to access this and fix it via the XCode GUI and the steps directly above.
+
+## Archived / No Longer Applicable Errors
+This project was started with Expo, but had to be ejected because some libraries 
+did not support it. Do not develop using Expo, even if it might still launch. 
+That being said, we are still using [unimodules](https://github.com/unimodules/react-native-unimodules), 
+so feel free to install and use packages from the Expo community.
+
+If you get cryptic errors like the following:
+
+```
+** BUILD FAILED **
+
+The following build commands failed:
+	CompileC /Users/jc/Library/Developer/Xcode/DerivedData/eduwallet-cikpfctcsrnvkqflqlievgbjvnfr/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RealmJS.build/Objects-normal/x86_64/RealmReact.o /Users/jc/gitlab\ github/digitalcredentials/learner-credential-wallet/node_modules/realm/react-native/ios/RealmReact/RealmReact.mm normal x86_64 objective-c++ com.apple.compilers.llvm.clang.1_0.compiler (in target 'RealmJS' from project 'Pods')
+(1 failure)
+```
+
+Then check your version of cocoa pods.  If it is 1.9.3, try upgrading it to 
+something newer, like 1.11.2_1
