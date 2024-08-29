@@ -37,6 +37,13 @@ Determine which `cocoapods` lib you have installed, and by what method. Run:
 #### Current Known Bug as of Dec 2023 for iOS
 An error about the `RTC_Folly` Pod. To fix this, you'll need to fix the syntax of a function call (as of writing) on `line 131` from `std::unary_function` to `std::__unary_function` in a file named `hash`. You'll be able to access this and fix it via the XCode GUI and the steps directly above.
 
+## Mac-related 
+### Android
+#### Error: EMFILE: too many open files, watch at FSEvent.FSWatcher._handle.onchange (node:internal/fs/watchers:207:21)
+
+Will need to install watchman `brew install watchman`. If this doesn't work, run watchman: `watchman`.
+
+
 ## Archived / No Longer Applicable Errors
 This project was started with Expo, but had to be ejected because some libraries 
 did not support it. Do not develop using Expo, even if it might still launch. 
