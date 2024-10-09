@@ -37,11 +37,28 @@ Determine which `cocoapods` lib you have installed, and by what method. Run:
 #### Current Known Bug as of Dec 2023 for iOS
 An error about the `RTC_Folly` Pod. To fix this, you'll need to fix the syntax of a function call (as of writing) on `line 131` from `std::unary_function` to `std::__unary_function` in a file named `hash`. You'll be able to access this and fix it via the XCode GUI and the steps directly above.
 
+#### Error running `yarn iOS`
+
+You may get the following error:
+
+> Your computer requires some additional setup before you can build onto physical iOS devices.
+>   Learn more: https://expo.fyi/setup-xcode-signing
+> CommandError: No code signing certificates are available to use.
+> error Command failed with exit code 1.
+> info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
+
+You may need to add your developer account and/or setup signing certificates. As suggested in the error, follow the instructions at:
+
+[https://yarnpkg.com/en/docs/cli/run](https://yarnpkg.com/en/docs/cli/run)
+
+There might be slight differences from those instructions if you've already got an account and simply need to renew your certificate.
+
 ## Mac-related 
 ### Android
 #### Error: EMFILE: too many open files, watch at FSEvent.FSWatcher._handle.onchange (node:internal/fs/watchers:207:21)
 
 Will need to install watchman `brew install watchman`. If this doesn't work, run watchman: `watchman`.
+
 
 
 ## Archived / No Longer Applicable Errors
