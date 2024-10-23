@@ -53,13 +53,14 @@ You may need to add your developer account and/or setup signing certificates. As
 
 There might be slight differences from those instructions if you've already got an account and simply need to renew your certificate.
 
-## Mac-related 
-### Android
-#### Error: EMFILE: too many open files, watch at FSEvent.FSWatcher._handle.onchange (node:internal/fs/watchers:207:21)
+## Android Related
+#### (on MAC) Error: EMFILE: too many open files, watch at FSEvent.FSWatcher._handle.onchange (node:internal/fs/watchers:207:21)
 
 Will need to install watchman `brew install watchman`. If this doesn't work, run watchman: `watchman`.
 
+#### Execution failed for task ':react-native-async-storage_async-storage:compileDebugJavaWithJavac'.
 
+LCW works optimally with JDK 17, please refer to this issue: https://github.com/react-native-async-storage/async-storage/issues/1057
 
 ## Archived / No Longer Applicable Errors
 This project was started with Expo, but had to be ejected because some libraries 
