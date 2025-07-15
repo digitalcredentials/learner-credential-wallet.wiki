@@ -92,6 +92,18 @@ You may need to add your developer account and/or setup signing certificates. As
 There might be slight differences from those instructions if you've already got an account and simply need to renew your certificate.
 
 ## Android Related
+
+#### Android hangs on App, does not load
+
+If prebuild is successful, but app hangs on splash page, try disabling Flipper (commenting out) locally on the following files located inside your Android directory:
+
+* android/app/src/main/java/app/lcw/MainApplication.kt
+* android/app/build.gradle
+
+> Would need to comment out this line on build.gradle, for example: `implementation("com.facebook.react:flipper-integration")`
+
+
+
 #### (on MAC) Error: EMFILE: too many open files, watch at FSEvent.FSWatcher._handle.onchange (node:internal/fs/watchers:207:21)
 
 Will need to install watchman `brew install watchman`. If this doesn't work, run watchman: `watchman`.
