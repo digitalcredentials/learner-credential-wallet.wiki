@@ -95,13 +95,12 @@ There might be slight differences from those instructions if you've already got 
 
 #### Android hangs on App, does not load
 
-If prebuild is successful, but app hangs on splash page, try disabling Flipper (commenting out) locally on the following files located inside your Android directory:
+If prebuild is successful, but app hangs on splash page, try disabling Flipper (commenting out) locally on the following files located inside your Android directory AFTER prebuild step:
 
 * android/app/src/main/java/app/lcw/MainApplication.kt
 * android/app/build.gradle
 
 > Would need to comment out this line on build.gradle, for example: `implementation("com.facebook.react:flipper-integration")`
-
 
 
 #### (on MAC) Error: EMFILE: too many open files, watch at FSEvent.FSWatcher._handle.onchange (node:internal/fs/watchers:207:21)
